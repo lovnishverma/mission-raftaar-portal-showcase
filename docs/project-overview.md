@@ -25,6 +25,11 @@ The **Mission RAFTAAR Portal** ([https://missionraftaar.org/](https://missionraf
 
 > **Ownership Note:** Mission RAFTAAR is an institutional flagship programme. Intellectual property, official programme data, and the proprietary portal codebase belong exclusively to the **Department of School Education, Government of Punjab** and **NIELIT Ropar**.
 
+### Key Project Leadership & Stakeholders
+
+- **[Yunes Khokhar](https://www.linkedin.com/in/faculty-yunes-khokhar-)** *(He/Him)* — Assistant State Project Director | Assessment Expert | EdTech Expert | Curriculum Developer & Reviewer | Subject Expert | Educational Researcher *(16+ Years Experience)*
+- **[Dr. Sarwan Singh](https://www.linkedin.com/in/imsarwansingh/)** — Joint Director at NIELIT, Chandigarh
+
 ---
 
 ## 3. The Four Core Pillars of Mission RAFTAAR

@@ -35,6 +35,7 @@
 - [Programme Impact Across Punjab](#-programme-impact-across-punjab)
 - [Repository Structure](#-repository-structure)
 - [Confidentiality & Intellectual Property](#-confidentiality--intellectual-property)
+- [Project Leadership & Acknowledgements](#-project-leadership--acknowledgements)
 
 ---
 
@@ -208,6 +209,17 @@ mission-raftaar-portal-showcase/
 - **Proprietary Code Excluded:** Application source code, internal routes, database schemas, environment configs, and server credentials are strictly private and **not present** in this repository.
 - **Zero Sensitive Data:** Zero student records, educator phone numbers/emails, Aadhaar IDs, or private institutional views are stored or depicted.
 - **Ownership Attribution:** Intellectual property and programme ownership of **Mission RAFTAAR** belong solely to the **Department of School Education, Government of Punjab** and **NIELIT Ropar**. This repository serves strictly as my personal engineering portfolio showcase.
+
+---
+
+## 🙏 Project Leadership & Acknowledgements
+
+Mission RAFTAAR was made possible through institutional vision, academic leadership, and technical guidance across the **Department of School Education, Government of Punjab** and **NIELIT**:
+
+- **[Yunes Khokhar](https://www.linkedin.com/in/faculty-yunes-khokhar-)** *(He/Him)* — *Assistant State Project Director | Assessment Expert | EdTech Expert | Curriculum Developer & Reviewer | Subject Expert | Educational Researcher (16+ Years Experience)*
+- **[Dr. Sarwan Singh](https://www.linkedin.com/in/imsarwansingh/)** — *Joint Director at NIELIT, Chandigarh*
+
+Grateful also to **NIELIT Ropar** as the implementation partner and the **Department of School Education, Government of Punjab** for spearheading this flagship educational technology initiative.
 
 ---
 
