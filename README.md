@@ -218,6 +218,7 @@ Mission RAFTAAR was made possible through institutional vision, academic leaders
 
 - **[Yunes Khokhar](https://www.linkedin.com/in/faculty-yunes-khokhar-)** *(He/Him)* — *Assistant State Project Director | Assessment Expert | EdTech Expert | Curriculum Developer & Reviewer | Subject Expert | Educational Researcher (16+ Years Experience)*
 - **[Dr. Sarwan Singh](https://www.linkedin.com/in/imsarwansingh/)** — *Joint Director at NIELIT, Chandigarh*
+- **[Anita Budhiraja](https://github.com/anitabudhiraja)** — *Scientist-E • Associate Dean – Academics • Head of Department (Training), NIELIT (Deemed to be University), Main Campus Ropar*
 
 Grateful also to **NIELIT Ropar** as the implementation partner and the **Department of School Education, Government of Punjab** for spearheading this flagship educational technology initiative.
 
