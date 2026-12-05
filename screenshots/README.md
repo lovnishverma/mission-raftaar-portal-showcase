@@ -1,27 +1,24 @@
-# Approved Portal Screenshots
+# Approved Public Portal Screenshots
 
 [← Back to Main README](../README.md)
 
 ---
 
-## Strict Privacy & Confidentiality Guidelines
+## Privacy & Confidentiality Compliance
 
-Before adding any image to this directory, verify that the screenshot meets **all** of the following conditions:
-
-- [ ] **Publicly Accessible or Approved:** Captured strictly from publicly accessible pages of [https://missionraftaar.org/](https://missionraftaar.org/) or officially approved for public portfolio display.
-- [ ] **No Confidential Dashboards:** Do **not** upload internal admin panels, moderation queues, or restricted institutional dashboards.
-- [ ] **No Personal Identifiable Information (PII):** Ensure no student names, teacher contact numbers, Aadhaar numbers, email addresses, or school-level private records are visible.
-- [ ] **No Infrastructure / Debug Leakage:** Ensure no browser developer console logs, internal URLs, API payloads, tokens, or error stack traces appear in the capture.
+Every screenshot in this directory has been visually verified against strict portfolio guidelines:
+- Captured strictly from **publicly accessible portal views** ([missionraftaar.org](https://missionraftaar.org/)).
+- **Zero Personal Identifiable Information (PII):** No student names, teacher contact details, emails, Aadhaar IDs, or individual school submission records appear.
+- **Zero Internal / Admin Views:** Admin panels, judging consoles, database structures, and confidential institutional workflows are excluded.
 
 ---
 
-## Planned Screenshot Placeholders
+## Published Screenshots
 
-Once approved screenshots are ready, save them in this folder using descriptive filenames and update the main `README.md` links accordingly:
-
-| Target Filename | Description | Status |
+| Filename | View | Description |
 | :--- | :--- | :--- |
-| `landing-page.png` | Public homepage of `missionraftaar.org` | `[Placeholder: Pending upload]` |
-| `programme-overview.png` | Public programme goals / initiative information section | `[Placeholder: Pending upload]` |
-| `registration-view.png` | Public-facing registration or guidelines interface *(blank/unfilled form only)* | `[Placeholder: Pending upload]` |
-| `mobile-responsive.png` | Optional mobile-responsive view of public portal pages | `[Placeholder: Pending upload]` |
+| [`landing-page.png`](landing-page.png) | **Public Homepage & Statewide Stats** | Desktop hero banner (`1440px`), bilingual English/Punjabi toggle, Dark Mode control, and aggregate *Mission RAFTAAR at a Glance* counters (`425` Schools, `23` Districts, `448+` Teachers Trained). |
+| [`four-pillars-journey.png`](four-pillars-journey.png) | **Four Pillars & Learning Journey** | Color-coded *Teach Tech*, *AI & IoT*, *Innovate*, and *Secure* pillar cards paired with the 7-stage learning pathway. |
+| [`ai-iot-pillar.png`](ai-iot-pillar.png) | **Pillar 02 — AI & IoT Programme Page** | Dedicated programme track overview highlighting statewide rollout across `425` schools in `23` districts (`2L+` students benefited). |
+| [`certificate-verification.png`](certificate-verification.png) | **Public Certificate Verification** | Open verification lookup tool for authenticating issued Mission RAFTAAR digital credentials. |
+| [`mobile-responsive.png`](mobile-responsive.png) | **Mobile-First Responsive View** | Clean `390px` mobile viewport showcasing responsive navigation, bilingual controls, and stacked hero actions. |
