@@ -24,6 +24,7 @@ Mission RAFTAAR was engineered with a **zero-framework, zero-build-step architec
 | **Progressive Web App (PWA)** | **Web App Manifest + Service Worker** | Offline resilience, installable mobile experience across low-bandwidth school networks |
 | **Data Visualization & Rich UI** | **Chart.js**, **Quill.js**, **Fancybox**, **Canvas Confetti**, **Font Awesome** | Analytics dashboards, rich lesson authoring, media lightboxes, achievement celebrations |
 | **Packaging & Reporting** | **PHP ZipArchive** & **UTF-8 CSV/Gazette Streams** | Portable `.zip` course backup/restore & instant Excel-compatible District/State Gazettes |
+| **Automated Email (`Auto-Mails`)** | **Transactional Email Dispatch Layer** *(SMTP / Mailer — `[Placeholder: confirm exact library if desired]`)* | Event-driven automated notifications for onboarding, portal updates, and stakeholder alerts *(configs/secrets excluded)* |
 | **Security Architecture** | **PDO Prepared Statements**, **CSRF Tokens**, **HTTP-Only Sessions**, **RBAC** | Strict SQLi/CSRF prevention, parameterized queries, and role-guard middleware |
 
 ---
@@ -48,6 +49,7 @@ flowchart TB
         LMS["LMS Engine, Proctor & Gamification"]
         FAIR["Digital Innovation Fair & Live Judging Engine"]
         COMM["Forums, Blogs, Mentoring & Helpdesk"]
+        MAIL["Automated Email & Notification Engine"]
         EXP["ZIP Course Packager & CSV Gazette Exporter"]
     end
 
@@ -66,6 +68,7 @@ flowchart TB
     AUTH --> LMS
     AUTH --> FAIR
     AUTH --> COMM
+    AUTH --> MAIL
     AUTH --> EXP
 
     LMS --> DB

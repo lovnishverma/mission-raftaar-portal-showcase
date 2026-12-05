@@ -70,3 +70,14 @@ Built to power Punjab's district-to-state **Digital Innovation Fair**:
 - **Student & Educator Tech Blog:** Publishing workflow with bookmarks, likes, and moderation controls.
 - **Integrated Support Helpdesk:** Structured support ticketing with real-time similar-issue suggestions, attachment handling, printable tickets, and threaded staff responses.
 - **1-on-1 Mentoring Threads:** Direct mentor-mentee communication channels linked to courses and innovation projects.
+
+---
+
+## 7. Automated Email & Notification System (`Auto-Mails`)
+
+To keep students, educators, school coordinators, and administrators informed across statewide operations without manual follow-ups, the portal includes an **automated email dispatch system**:
+
+- **Event-Driven Transactional Emails:** Automatically dispatches structured email notifications across key portal workflows (such as account onboarding/registration confirmations, credential/access notices, submission & status updates, and helpdesk/support activity — *confirm exact active triggers as needed*).
+- **Role-Aware Stakeholder Communication:** Delivers timely updates tailored to participating students, teachers, evaluators, and institutional coordinators without manual intervention.
+- **Template & Branding Consistency:** Uses structured HTML email layouts aligned with Mission RAFTAAR institutional communication standards.
+- **Security & Privacy Safeguards:** All SMTP relay settings, sender credentials, environment secrets, internal mail logs, and recipient addresses are strictly excluded from this public repository.

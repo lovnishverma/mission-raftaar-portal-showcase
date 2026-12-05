@@ -111,6 +111,7 @@ flowchart TB
 - **🏆 Digital Innovation Fair (Tech Fair) & Live Judging Engine:** End-to-end project submission, non-destructive edit/update lifecycle, collision-free per-project syncing, multi-judge weighted rubrics, deterministic tie-breakers, **Projector / TV Kiosk Mode** auto-cycling across 23 districts, District/State Gazette CSV exports, and strict **zero-autodeclaration** winner governance.
 - **👥 Multi-Tier Role Governance & Capacity Building:** Differentiated **Teacher Authorization Tiers** (`Computer Teacher` vs. `Volunteer Teacher`), **Local Admin** regional oversight with isolated **Lesson Preview Mode**, enterprise **Bulk CSV School/User Importers**, webinar management, batch attendance, surveys, and travel claim workflows.
 - **💬 Community, Mentoring & Helpdesk:** Categorized discussion forums, technical blogging platform with bookmarks/moderation, threaded mentor-mentee portals, and a printable Helpdesk ticketing system with similar-issue detection.
+- **✉️ Automated Email Notifications (`Auto-Mails`):** Event-driven transactional email engine automating onboarding confirmations, status updates, and stakeholder notifications *(SMTP/credentials strictly excluded)*.
 - **📱 Bilingual PWA & Responsive Design System:** Web App Manifest + Service Worker offline support, Dark Mode theme system, and English/Punjabi bilingual toggle.
 
 ➡️ Read the full breakdown in [docs/platform-features.md](docs/platform-features.md) and [docs/architecture-case-study.md](docs/architecture-case-study.md).
